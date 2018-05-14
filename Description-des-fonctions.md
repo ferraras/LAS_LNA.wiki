@@ -28,15 +28,13 @@ La classe Equipe simule une équipe formée de 1 ou plusieurs joueurs
 Elle possède les attributs suivants : 
 
 `public:`
-
-`string nom;`             "contient le nom de l'équipe"
-`list<string> palmares;`  "contient les nom des événements remportés par l'équipe" 
-`short ID;`               "contient l'ID (le numéros attribué) de l'équipe"
+* `string nom;`             "contient le nom de l'équipe"
+* `list<string> palmares;`  "contient les nom des événements remportés par l'équipe" 
+* `short ID;`               "contient l'ID (le numéros attribué) de l'équipe"
  
 `private:`
-
-`int niveauEquipe=0;`       "contient la somme des niveaux des joueurs de l'équipe"
-`list<Joueur> listJoueur;`  "contient les joueurs de l'équipe"
+* `int niveauEquipe=0;`       "contient la somme des niveaux des joueurs de l'équipe"
+* `list<Joueur> listJoueur;`  "contient les joueurs de l'équipe"
 
 les fonctions suivantes : 
 
