@@ -2,12 +2,14 @@
 La classe joueur simule un joueur de hockey.
 
 Elle possède les attributs suivants : 
+
 `private:`
 * `string nom;`  "contient le nom du joueur"
 * `int nbButs;`  "contient le nombre de buts que le joueur a marqué durant ça carrière"
 * `int level;`   "contient le niveau du joueur (Min 1 = faible, Max 1 = fort)"
 
 les fonctions suivantes : 
+
 `public:`
 * `void afficher();`  "affiche à l'écran `nom`, `nbButs` et `level`"
 * `int getLevel();`   "retourne `level`"
@@ -24,6 +26,7 @@ et les constructeurs suivants :
 La classe Equipe simule une équipe formée de 1 ou plusieurs joueurs
 
 Elle possède les attributs suivants : 
+
 `public:` 
 `string nom;`             "contient le nom de l'équipe"
 `list<string> palmares;`  "contient les nom des événements remportés par l'équipe" 
