@@ -51,5 +51,31 @@ et les constructeurs suivants :
 * `Equipe(string nom,short ID);`  "initialise une équipe avec les attributs entrés en paramètres"
 
 ## Classe Match
+La classe Match simule un match joué entre deux équipes
+
+Elle possède les attributs suivants :
+
+`public:`
+* `bool termine= false;`  "contient la variable qui détermine si le match a été joué"
+* `string lieu;`          "contient le lieu ou se déroule le match"
+* `Equipe hote;`          "contient le nom de l'équipe hôte"
+* `Equipe invite;`        "contient le nom de l'équipe invitée"
+
+`private:`
+* `int scoreHote;`          "contient le score de l'équipe hôte"
+* `int scoreInvite;`        "contient le score de l'équipe invitée"
+* `string equipeGagnante;`  "contient le nom de l'équipe gagnante"
+
+les fonctions suivantes :
+
+`public: `
+* `void generateurScore();`  "génère le score et définit l'équipe gagnante"
+* `void afficherScore();`    "affiche à l'écran `lieu`, `hote.nom`, `invite.nom`, `equipeGagnante`, `scoreHote` et `scoreInvite`"
+* `void reset();`            "réinitialise les attributs du match avec leur valeurs initiales"
+
+et les constructeurs suivants :
+`public:`
+* `Match();`                      "initialise un match avec `lieu = " ";`, `scoreHote=0`, `scoreInvite=0` et `termine=false`"
+* `Match(string,Equipe,Equipe);`  "initialise un match avec les attributs entrés en paramètres"
 
 ## Classe Championnat
