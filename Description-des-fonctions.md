@@ -66,14 +66,15 @@ Elle possède les attributs suivants :
 * `int scoreInvite;`        "contient le score de l'équipe invitée"
 * `string equipeGagnante;`  "contient le nom de l'équipe gagnante"
 
-les fonctions suivantes :
+les fonctions suivantes:
 
 `public: `
 * `void generateurScore();`  "génère le score et définit l'équipe gagnante"
 * `void afficherScore();`    "affiche à l'écran `lieu`, `hote.nom`, `invite.nom`, `equipeGagnante`, `scoreHote` et `scoreInvite`"
 * `void reset();`            "réinitialise les attributs du match avec leur valeurs initiales"
 
-et les constructeurs suivants :
+et les constructeurs suivants:
+
 `public:`
 * `Match();`                      "initialise un match avec `lieu = " ";`, `scoreHote=0`, `scoreInvite=0` et `termine=false`"
 * `Match(string,Equipe,Equipe);`  "initialise un match avec les attributs entrés en paramètres"
@@ -89,6 +90,7 @@ Elle possède les attributs suivants :
 * `string nom;`            "contient le nom du tournois"
 
 les fonctions suivantes :
+
 `public:`
 * `void ajouterEquipe(Equipe);`            "ajoute une équipe à `equipes`
 * `void agenderMatch(Match);`              "ajoute un match à `match`
@@ -98,6 +100,7 @@ les fonctions suivantes :
 * `void afficherMatchesJoues();`           "affiche à l'écran le résultats des match joués"
 
 et les constructeurs suivants :
+
 `public:`
 * `Championnat();`
 * `Championnat(string);`
