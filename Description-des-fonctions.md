@@ -102,5 +102,5 @@ les fonctions suivantes :
 et les constructeurs suivants :
 
 `public:`
-* `Championnat();`
-* `Championnat(string);`
+* `Championnat();`        "initialise un championnat avec `nom = "a l'amiable"`" 
+* `Championnat(string);`  "initialise un championnat avec les attributs entrés en paramètres"
