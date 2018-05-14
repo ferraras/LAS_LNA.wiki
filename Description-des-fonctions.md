@@ -79,3 +79,25 @@ et les constructeurs suivants :
 * `Match(string,Equipe,Equipe);`  "initialise un match avec les attributs entrés en paramètres"
 
 ## Classe Championnat
+La classe championnat simule un tournois entre plusieurs équipes
+
+Elle possède les attributs suivants :
+
+`private:`
+* `list<Match> matches;`   "contient les matches agendés pour ce tournois"
+* `list<Equipe> equipes;`  "contient les équipes participantes au tournois"
+* `string nom;`            "contient le nom du tournois"
+
+les fonctions suivantes :
+`public:`
+* `void ajouterEquipe(Equipe);`            "ajoute une équipe à `equipes`
+* `void agenderMatch(Match);`              "ajoute un match à `match`
+* `void jouerMatch(short ID1,short ID2);`  "prend en paramètre l'ID des deux équipe choisies, effectue le match correspondant dans `matches` et génère le score"
+* `void reinitialiser();`                  "réinitialise le tournois"
+* `void afficherEquipes();`                "affiche à l'écran `equipes`
+* `void afficherMatchesJoues();`           "affiche à l'écran le résultats des match joués"
+
+et les constructeurs suivants :
+`public:`
+* `Championnat();`
+* `Championnat(string);`
