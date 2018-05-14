@@ -20,7 +20,7 @@ et les constructeurs suivants :
 `public:`
 * `Joueur();`  "initialise un joueur avec `nom = "no name"`, `nbButs = 0`et `level = 0`"
 * `Joueur(string nom,int nbButs,int level);`  "initialise un joueur avec les attributs entrés en paramètres"
-* `Joueur(const Joueur &source);`  " initialise un joueur avec les attributs égaux à ceux du joueur entré en paramètre"
+* `Joueur(const Joueur &source);`  "initialise un joueur avec les attributs égaux à ceux du joueur entré en paramètre"
 
 ## Classe Equipe
 La classe Equipe simule une équipe formée de 1 ou plusieurs joueurs
@@ -38,7 +38,18 @@ Elle possède les attributs suivants :
 
 les fonctions suivantes : 
 
+`public:`
+* `void engager(Joueur);`      "ajoute un joueur à l'équipe"
+* `void addPalmares(string);`  "ajoute un événement au palmares de l'équipe" 
+* `void afficher();`           "affiche à l'écran `nom`, `ID`, `listJoueur` et `palmares`"
+* `int getNiveauEquipe();`     "retourne `niveauEquipe`"
+
 et les constructeurs suivants : 
+
+`public:`               
+* `Equipe();`                     "initialise une équipe avec `nom = "no name"`, `ID = 0`et `niveauEquipe = 0`"
+* `Equipe(string nom,short ID);`  "initialise une équipe avec les attributs entrés en paramètres"
+
 ## Classe Match
 
 ## Classe Championnat
